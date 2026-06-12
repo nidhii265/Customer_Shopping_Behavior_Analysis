@@ -29,4 +29,4 @@ This project analyzes customer shopping behavior using Python.
 - Young adults show diverse category interest
 
 ## 📌 Author
-Shridhar
+Srinidhi G
